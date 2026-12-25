@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Dead Rail: Zombie Survival</title>
+  <meta name="description" content="Privacy Policy for Dead Rail: Zombie Survival (com.aistudio.deadrail.krxmtv) developed by Nova Sonic.">
+  <style>
+    :root {
+      --bg: #0c0f14;
+      --card: #151a22;
+      --card-alt: #1b222d;
+      --border: #2c3545;
+      --amber: #f5b82e;
+      --crimson: #e63946;
+      --cyan: #4dd0e1;
+      --text: #e8ecf2;
+      --muted: #9aa5b5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1b1614 0%, #151a22 65%, #231418 100%);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--amber);
+      border-radius: 12px;
+      padding: 28px 26px;
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--bg);
+      background: var(--amber);
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+    }
+
+    .meta-item span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .meta-item strong {
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .meta-item code {
+      color: var(--cyan);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+    }
+
+    nav.toc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      font-size: 14px;
+    }
+
+    nav.toc strong {
+      display: block;
+      color: var(--amber);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    nav.toc ol {
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 4px 18px;
+    }
+
+    nav.toc a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 19px;
+      color: var(--amber);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 15.5px;
+      color: #ffffff;
+      margin: 14px 0 6px;
+    }
+
+    p {
+      margin-bottom: 11px;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--cyan);
+    }
+
+    .callout {
+      background: var(--card-alt);
+      border-left: 3px solid var(--amber);
+      border-radius: 0 6px 6px 0;
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+
+    .callout.warn {
+      border-left-color: var(--crimson);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--card-alt);
+      color: var(--amber);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .contact-box {
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box a {
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      header, section {
+        padding: 18px 16px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      table {
+        display: block;
+        overflow-x: auto;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+        padding: 0;
+      }
+      header, nav.toc, section, .callout, .contact-box {
+        background: #ffffff !important;
+        color: #111111 !important;
+        border-color: #cccccc !important;
+        break-inside: avoid;
+      }
+      h1, h2, h3, strong, p, li, td {
+        color: #111111 !important;
+      }
+      a, code {
+        color: #0b57d0 !important;
+      }
+      .badge {
+        border: 1px solid #111111;
+        color: #111111;
+        background: #f2f2f2;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Privacy Policy</div>
+      <h1>Dead Rail: Zombie Survival</h1>
+      <p>
+        This Privacy Policy explains how <strong>Nova Sonic</strong> handles information when you play
+        the Android mobile game <strong>Dead Rail: Zombie Survival</strong>.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span>App Name</span>
+          <strong>Dead Rail: Zombie Survival</strong>
+        </div>
+        <div class="meta-item">
+          <span>Package Name</span>
+          <code>com.aistudio.deadrail.krxmtv</code>
+        </div>
+        <div class="meta-item">
+          <span>Developer</span>
+          <strong>Nova Sonic</strong>
+        </div>
+        <div class="meta-item">
+          <span>Contact Email</span>
+          <strong><a href="mailto:jitukarbat033@gmail.com">jitukarbat033@gmail.com</a></strong>
+        </div>
+        <div class="meta-item">
+          <span>Effective Date</span>
+          <strong>December 25, 2026</strong>
+        </div>
+        <div class="meta-item">
+          <span>Last Updated</span>
+          <strong>December 25, 2026</strong>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Table of contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#overview">1. Overview</a></li>
+        <li><a href="#local-data">2. Data Stored Locally on Your Device</a></li>
+        <li><a href="#personal-data">3. Personal Data We Do Not Collect</a></li>
+        <li><a href="#admob">4. Advertising &amp; Google AdMob</a></li>
+        <li><a href="#permissions">5. Device Permissions</a></li>
+        <li><a href="#retention">6. Data Retention, Backup &amp; Deletion</a></li>
+        <li><a href="#children">7. Children's Privacy</a></li>
+        <li><a href="#security">8. Security</a></li>
+        <li><a href="#rights">9. Your Privacy Rights &amp; Ad Choices</a></li>
+        <li><a href="#changes">10. Changes to This Privacy Policy</a></li>
+        <li><a href="#contact">11. Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <section id="overview">
+      <h2>1. Overview</h2>
+      <p>
+        <strong>Dead Rail: Zombie Survival</strong> (package name:
+        <code>com.aistudio.deadrail.krxmtv</code>) is a single-player pixel-art action survival game
+        developed by <strong>Nova Sonic</strong>. The game is offered as a free-to-play app supported
+        by third-party advertising through <strong>Google AdMob</strong>.
+      </p>
+      <p>
+        By installing or using the app, you agree to the collection and use of information strictly as
+        described in this Privacy Policy.
+      </p>
+    </section>
+
+    <section id="local-data">
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>
+        Nova Sonic does not operate an account server or collect gameplay records directly. To let you
+        keep your progress between sessions, the game stores the following non-personal gameplay data
+        locally on your device using Android <code>SharedPreferences</code>:
+      </p>
+      <ul>
+        <li>In-game coins, high score, and sequential wave unlock progress (Waves 1–35).</li>
+        <li>Owned and equipped characters, weapons (including your 3-gun active loadout), helmets, armor, and boots.</li>
+        <li>Gear upgrade levels (LV 1–LV 5) and reserve ammunition counts for finite-ammo weapons.</li>
+        <li>Active run checkpoint data (current wave, remaining wave time, HP, score, kills, and magazine state).</li>
+        <li>Unlocked Story Log entries and tutorial completion status.</li>
+        <li>User preferences (sound effects, music, vibration, screen shake, master volume, difficulty, and visual FX settings).</li>
+      </ul>
+      <div class="callout">
+        This local gameplay data stays on your device (and may be included in your personal Android
+        cloud backup if Auto Backup is enabled in your device settings). Nova Sonic cannot view or
+        access your local save file.
+      </div>
+    </section>
+
+    <section id="personal-data">
+      <h2>3. Personal Data We Do Not Collect</h2>
+      <p>
+        Dead Rail: Zombie Survival does <strong>not</strong> require registration, login, or account
+        creation. Nova Sonic does <strong>not</strong> directly ask for or collect:
+      </p>
+      <ul>
+        <li>Your real name, email address, phone number, or home address.</li>
+        <li>Contacts, calendar events, SMS messages, or call logs.</li>
+        <li>Camera photos, videos, audio recordings, or files from your gallery/storage.</li>
+        <li>Precise GPS location or background location history.</li>
+        <li>Payment card details or banking information.</li>
+      </ul>
+    </section>
+
+    <section id="admob">
+      <h2>4. Advertising &amp; Google AdMob</h2>
+      <p>
+        This app integrates <strong>Google AdMob</strong> (provided by Google LLC) to display ads
+        (such as banner, interstitial, or rewarded video ads) so the game can remain free to play.
+      </p>
+      <p>
+        When ads are loaded or shown, Google AdMob and Google Play Services may automatically collect
+        and process certain information in accordance with Google's own privacy policy, including:
+      </p>
+      <ul>
+        <li><strong>Device Identifiers:</strong> such as the Google Advertising ID (AAID) or app set ID.</li>
+        <li><strong>IP Address &amp; Approximate Location:</strong> IP address may be used to estimate general country/region for relevant ads and fraud prevention.</li>
+        <li><strong>Device &amp; App Information:</strong> device model, operating system version, language, screen size, app version, and network status.</li>
+        <li><strong>Ad Interaction &amp; Diagnostic Data:</strong> ad impressions, clicks, video completion events, crash logs, and performance telemetry used for ad delivery, frequency capping, billing, and security.</li>
+      </ul>
+      <p>
+        Depending on your region (such as the EEA, UK, or Switzerland) and consent preferences, ads
+        may be <strong>personalized</strong> or <strong>non-personalized</strong>. Where required by
+        law, a consent prompt will be shown before personalized advertising is enabled.
+      </p>
+      <h3>Third-Party Privacy Links</h3>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Advertising Technologies</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Partner Sites &amp; Apps</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy &amp; Data Information</a></li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>5. Device Permissions</h2>
+      <p>The app requests only the minimum Android permissions needed for gameplay and ads:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>VIBRATE</code></td>
+            <td>Provides optional haptic vibration feedback during combat, explosions, and hits. You can turn this off anytime inside the game's Settings menu.</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+            <td>Required by Google AdMob to load ads and verify network connectivity. (Core single-player gameplay works offline.)</td>
+          </tr>
+          <tr>
+            <td><code>com.google.android.gms.permission.AD_ID</code></td>
+            <td>Used by Google AdMob / Google Play Services (on Android 13+) for advertising measurement, fraud prevention, and ad delivery, subject to your device ad settings.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        The app does <strong>not</strong> request dangerous runtime permissions such as Camera,
+        Microphone, Contacts, Storage/Photos, or Precise Location.
+      </p>
+    </section>
+
+    <section id="retention">
+      <h2>6. Data Retention, Backup &amp; Deletion</h2>
+      <ul>
+        <li><strong>Local Game Data:</strong> Kept on your device until you clear app storage or uninstall <em>Dead Rail: Zombie Survival</em>. You can delete all saved progress anytime via <em>Android Settings &rarr; Apps &rarr; Dead Rail: Zombie Survival &rarr; Storage &rarr; Clear Storage / Clear Data</em>.</li>
+        <li><strong>Android Auto Backup:</strong> Android may automatically back up your app preferences to your personal Google account if enabled on your device. You can manage or remove backups in your device's Google Backup settings.</li>
+        <li><strong>AdMob Data:</strong> Information collected by Google AdMob is retained and managed according to Google's privacy and retention policies.</li>
+        <li><strong>Support Emails:</strong> If you email us at <a href="mailto:jitukarbat033@gmail.com">jitukarbat033@gmail.com</a>, we use your email address solely to reply to your support request and do not sell or share it with marketers.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>7. Children's Privacy</h2>
+      <div class="callout warn">
+        <strong>Dead Rail: Zombie Survival</strong> contains fictional zombie combat and is intended
+        for a general teen/adult audience. It is <strong>not</strong> directed at children under the
+        age of 13.
+      </div>
+      <p>
+        Nova Sonic does not knowingly collect personal information from children under 13 (or the
+        applicable minimum age in your jurisdiction). If you are a parent or guardian and believe a
+        child has provided personal information to us, please contact us at
+        <a href="mailto:jitukarbat033@gmail.com">jitukarbat033@gmail.com</a> so we can promptly
+        address the issue.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2>8. Security</h2>
+      <p>
+        All game saves remain isolated inside Android's sandboxed app storage. Any network traffic
+        initiated by third-party advertising SDKs (such as Google AdMob) uses industry-standard
+        encryption (HTTPS/TLS). While no method of electronic transmission or storage is 100% secure,
+        we strive to follow Android and Google Play security best practices.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2>9. Your Privacy Rights &amp; Ad Choices</h2>
+      <p>
+        Depending on where you live (including rights under GDPR, UK GDPR, CCPA/CPRA, or India's
+        DPDP Act), you may have rights to access, correct, delete, or restrict processing of your
+        personal data, as well as the right to opt out of personalized advertising.
+      </p>
+      <ul>
+        <li><strong>Reset or Delete Advertising ID:</strong> Open <em>Android Settings &rarr; Privacy (or Google) &rarr; Ads</em> to reset your Advertising ID or opt out of ad personalization ("Delete advertising ID" on supported Android versions).</li>
+        <li><strong>Delete Local App Data:</strong> Clear the app's storage or uninstall the app from your device at any time.</li>
+        <li><strong>Contact for Privacy Requests:</strong> Email <a href="mailto:jitukarbat033@gmail.com">jitukarbat033@gmail.com</a> with the subject line <em>"Privacy Request — Dead Rail: Zombie Survival"</em>.</li>
+      </ul>
+    </section>
+
+    <section id="changes">
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time (for example, when adding new features,
+        updating ad networks, or meeting updated Google Play requirements). Any changes will be
+        posted on this page with an updated <strong>"Last Updated"</strong> date. Continued use of
+        the app after changes are posted means you accept the revised Privacy Policy.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>11. Contact Us</h2>
+      <p>
+        If you have any questions, feedback, or privacy requests regarding
+        <strong>Dead Rail: Zombie Survival</strong>, please contact us:
+      </p>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> Nova Sonic</p>
+        <p><strong>App Name:</strong> Dead Rail: Zombie Survival</p>
+        <p><strong>Package Name:</strong> <code>com.aistudio.deadrail.krxmtv</code></p>
+        <p><strong>Email:</strong> <a href="mailto:jitukarbat033@gmail.com">jitukarbat033@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Nova Sonic. All rights reserved. &bull; Dead Rail: Zombie Survival (com.aistudio.deadrail.krxmtv)
+    </footer>
+  </div>
+</body>
+</html>
